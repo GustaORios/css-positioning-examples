@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css" />
+    <title>Home - Nav Example</title>
+</head>
+
+<body>
+    <header aria-label="Header Information">
+        <nav aria-label="Navigation ELement">
+            <a href="../index.html" class="logo"><img src="../assets/imgs/hifive.png" alt="logo"></a>
+            <span></span>
+            <ul class="menu">
+                <li><a href="../index.html" class="navlink">Home</a></li>
+                <li><a href="#" class="navlink" id="current_page">About</a></li>
+                <li><a href="./services.html" class="navlink">Services</a>
+                    <ul class="dropdown">
+                        <li><a class="navlink" href="#">Gardening</a></li>
+                        <li><a class="navlink" href="#">Landscaping</a></li>
+                        <li><a class="navlink" href="#">Weed Control</a></li>
+                        <li><a class="navlink" href="#">Tree removal</a></li>
+                    </ul>
+                </li>
+                <li><a href="./contact.html" class="navlink">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main aria-label="Main Information">
+        <div class="stickyDiv">Sticky Div</div>
+        <div class="homepage-content">
+            <h1 style="text-align: center;">About</h1>
+            <div class="backToTop">
+                <a href="./about.html" class="logo"><img src="../assets/imgs/gotop.png" alt="logo"></a>
+            </div>
+        </div>
+    </main>
+
+    <footer aria-label="Footer Information">
+        <nav aria-label="Footer Navigation">
+            <ul>
+                <li id="footerLink"><a class="navlink" href="#">FAQ</a></li>
+                <li id="footerLink"><a class="navlink" href="#">Terms</a></li>
+                <li id="footerLink"><a class="navlink" href="#">Privacy</a></li>
+                <li id="footerLink"><a class="navlink" href="#">Cookies</a></li>
+            </ul>
+        </nav>
+        <hr>
+        <p>&copy; <time datetime="2025-01-01">2025</time> Gustavo. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
